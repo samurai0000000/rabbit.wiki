@@ -1,5 +1,9 @@
 My daughter and I started this project from scratch on Apr 7th, 2023.
 
+As of May 19, 2023:
+
+![IMG_1105](https://github.com/samurai0000000/rabbit/assets/1538973/4b6a44fb-c5cd-4c35-b8e3-72a61ad8da9d)
+
 As of Apr 29, 2023:
 
 ![DSC_0212](https://user-images.githubusercontent.com/1538973/235819247-3332d457-2e13-4cb9-a08e-0c7250402688.JPG)
